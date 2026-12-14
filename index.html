@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <title>PINK SHOP — Интернет-магазин</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announcement">
+  ♡ Добро пожаловать в PINK SHOP — покупки с удовольствием ♡
+</div>
+
+<header class="header">
+  <a class="logo" href="#">
+    <span class="logo-mark">P</span>
+    <span>PINK<span class="logo-light">SHOP</span></span>
+  </a>
+
+  <nav class="desktop-nav">
+    <a href="#catalog">Каталог</a>
+    <a href="#benefits">О магазине</a>
+    <a href="#footer">Контакты</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="icon-btn" id="favoritesBtn">
+      ♡ <span id="favCount">0</span>
+    </button>
+    <button class="icon-btn" id="cartBtn">
+      🛍 <span id="cartCount">0</span>
+    </button>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">✦ ТВОЁ МЕСТО ДЛЯ ПОКУПОК</span>
+
+    <h1>
+      Маленькие радости.<br>
+      <span>Большой стиль.</span>
+    </h1>
+
+    <p>
+      Находи любимые вещи, открывай новинки
+      и добавляй немного розового настроения
+      в каждый день.
+    </p>
+
+    <a class="primary-btn" href="#catalog">
+      Перейти к покупкам <span>↗</span>
+    </a>
+
+    <div class="hero-note">
+      ♡ Выбирай то, что нравится именно тебе
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="hero-orbit orbit-one"></div>
+    <div class="hero-orbit orbit-two"></div>
+
+    <div class="floating-tag tag-top">NEW ✨</div>
+
+    <div class="gift gift-back"><i></i></div>
+    <div class="gift gift-front"><i></i><b>♡</b></div>
+
+    <div class="hero-flower flower-one">✿</div>
+    <div class="hero-flower flower-two">✧</div>
+
+    <div class="floating-tag tag-bottom">LOVE IT!</div>
+  </div>
+</section>
+
+<section class="category-section section-wrap">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">ВЫБИРАЙ СВОЁ</span>
+      <h2>Популярные категории</h2>
+    </div>
+    <span class="heading-flower">✿</span>
+  </div>
+
+  <div class="category-grid" id="categoryGrid">
+    <button class="category-card active" data-category="Все">
+      <span class="category-icon">✦</span>
+      <b>Все товары</b>
+      <small>Весь каталог</small>
+    </button>
+
+    <button class="category-card" data-category="Одежда">
+      <span class="category-icon">♧</span>
+      <b>Одежда</b>
+      <small>Стиль каждый день</small>
+    </button>
+
+    <button class="category-card" data-category="Красота">
+      <span class="category-icon">♡</span>
+      <b>Красота</b>
+      <small>Уход и косметика</small>
+    </button>
+
+    <button class="category-card" data-category="Электроника">
+      <span class="category-icon">⌁</span>
+      <b>Электроника</b>
+      <small>Умные решения</small>
+    </button>
+
+    <button class="category-card" data-category="Для дома">
+      <span class="category-icon">⌂</span>
+      <b>Для дома</b>
+      <small>Уютные детали</small>
+    </button>
+
+    <button class="category-card" data-category="Аксессуары">
+      <span class="category-icon">◇</span>
+      <b>Аксессуары</b>
+      <small>Твой акцент</small>
+    </button>
+  </div>
+</section>
+
+<section class="catalog-section section-wrap" id="catalog">
+  <div class="section-heading catalog-heading">
+    <div>
+      <span class="eyebrow">PICK YOUR FAVORITE</span>
+      <h2>Наши товары</h2>
+      <p class="muted">
+        Красивые находки для любого настроения.
+      </p>
+    </div>
+
+    <span class="product-total" id="productTotal">0 товаров</span>
+  </div>
+
+  <div class="toolbar">
+    <label class="search-box">
+      <span>⌕</span>
+      <input
+        id="searchInput"
+        type="search"
+        placeholder="Найти что-нибудь красивое..."
+      >
+    </label>
+
+    <select id="sortSelect">
+      <option value="featured">Сначала популярные</option>
+      <option value="price-low">Сначала дешевле</option>
+      <option value="price-high">Сначала дороже</option>
+      <option value="name">По названию</option>
+    </select>
+  </div>
+
+  <div class="chips" id="filterChips">
+    <button class="chip active" data-category="Все">Все</button>
+    <button class="chip" data-category="Одежда">Одежда</button>
+    <button class="chip" data-category="Красота">Красота</button>
+    <button class="chip" data-category="Электроника">Электроника</button>
+    <button class="chip" data-category="Для дома">Для дома</button>
+    <button class="chip" data-category="Аксессуары">Аксессуары</button>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+
+  <div class="empty-state hidden" id="emptyState">
+    <span>♡</span>
+    <h3>Ничего не нашлось</h3>
+    <p>Попробуй изменить запрос или категорию.</p>
+    <button class="secondary-btn" id="resetFilters">
+      Сбросить фильтры
+    </button>
+  </div>
+</section>
+
+<section class="promo section-wrap" id="benefits">
+  <div class="promo-decoration">♡</div>
+
+  <div>
+    <span class="eyebrow">A LITTLE MORE LOVE</span>
+    <h2>Покупки должны<br>приносить радость.</h2>
+    <p>
+      Мы собрали разные категории в одном месте,
+      чтобы тебе было проще находить то, что нравится.
+    </p>
+  </div>
+
+  <div class="promo-stats">
+    <div><b>♡</b><span>Удобный каталог</span></div>
+    <div><b>✦</b><span>Любимые товары</span></div>
+    <div><b>✿</b><span>Приятный дизайн</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer id="footer" class="footer">
+  <a class="logo" href="#">
+    <span class="logo-mark">P</span>
+    <span>PINK<span class="logo-light">SHOP</span></span>
+  </a>
+  <p>Магазин приятных покупок ♡</p>
+  <small>© <span id="year"></span> PINK SHOP</small>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="cartDrawer">
+  <div class="drawer-head">
+    <div>
+      <span class="eyebrow">ТВОИ ПОКУПКИ</span>
+      <h2>Корзина <span id="drawerCount">(0)</span></h2>
+    </div>
+    <button class="close-btn" data-close>×</button>
+  </div>
+
+  <div class="cart-items" id="cartItems"></div>
+
+  <div class="cart-bottom">
+    <div class="total-row">
+      <span>Итого</span>
+      <b id="cartTotal">0 ₴</b>
+    </div>
+
+    <button class="primary-btn full-btn" id="checkoutBtn">
+      Оформить заказ <span>→</span>
+    </button>
+
+    <p class="tiny-note">
+      Демонстрационный режим оформления заказа.
+    </p>
+  </div>
+</aside>
+
+<aside class="drawer" id="favoritesDrawer">
+  <div class="drawer-head">
+    <div>
+      <span class="eyebrow">СОХРАНЁННОЕ</span>
+      <h2>Избранное ♡</h2>
+    </div>
+    <button class="close-btn" data-close>×</button>
+  </div>
+
+  <div class="cart-items" id="favoriteItems"></div>
+</aside>
+
+<div class="modal-backdrop" id="checkoutModal">
+  <form class="checkout-modal" id="checkoutForm">
+
+    <button type="button" class="close-btn modal-close" data-modal-close>
+      ×
+    </button>
+
+    <span class="eyebrow">ПОСЛЕДНИЙ ШАГ</span>
+    <h2>Оформление заказа</h2>
+
+    <p class="muted">
+      Оставь свои контактные данные.
+    </p>
+
+    <label>
+      Твоё имя
+      <input name="name" required maxlength="100" placeholder="Имя">
+    </label>
+
+    <label>
+      Телефон
+      <input name="phone" required maxlength="40" type="tel" placeholder="+380...">
+    </label>
+
+    <label>
+      Email
+      <input name="email" type="email" maxlength="120" placeholder="Email">
+    </label>
+
+    <label>
+      Адрес доставки
+      <input name="address" maxlength="250" placeholder="Город, улица, отделение">
+    </label>
+
+    <div class="checkout-total">
+      <span>К оплате</span>
+      <b id="checkoutTotal">0 ₴</b>
+    </div>
+
+    <button class="primary-btn full-btn" type="submit">
+      Подтвердить заказ <span>♡</span>
+    </button>
+
+    <p class="form-message" id="formMessage"></p>
+  </form>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

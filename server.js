@@ -5,8 +5,7 @@ const path = require("path");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-app.use(express.json());
-
+app.use(express.json({ limit: "1mb" }));
 app.use(express.static(__dirname));
 
 const orders = [];
@@ -19,10 +18,10 @@ app.post("/api/orders", (req, res) => {
   const { customer, items } = req.body || {};
 
   if (
-    !customer?.name ||
-    !customer?.phone ||
+    !customer?.name?.trim() ||
+    !customer?.phone?.trim() ||
     !Array.isArray(items) ||
-    !items.length
+    items.length === 0
   ) {
     return res.status(400).json({
       error: "Заполните имя, телефон и добавьте товары."
@@ -33,7 +32,7 @@ app.post("/api/orders", (req, res) => {
     id: String(item.id || ""),
     name: String(item.name || ""),
     price: Number(item.price),
-    quantity: Math.max(1, Number(item.quantity) || 1)
+    quantity: Math.max(1, Math.min(99, Number(item.quantity) || 1))
   }));
 
   if (safeItems.some(item =>
@@ -49,7 +48,11 @@ app.post("/api/orders", (req, res) => {
 
   const order = {
     id: "PS-" + Date.now(),
-    customer,
+    customer: {
+      name: String(customer.name).trim(),
+      phone: String(customer.phone).trim(),
+      comment: String(customer.comment || "").trim()
+    },
     items: safeItems,
     total: safeItems.reduce(
       (sum, item) => sum + item.price * item.quantity,
@@ -59,8 +62,7 @@ app.post("/api/orders", (req, res) => {
   };
 
   orders.push(order);
-
-  console.log("Новый заказ:", order);
+  console.log("Новый заказ:", JSON.stringify(order, null, 2));
 
   res.status(201).json({
     ok: true,
@@ -73,5 +75,5 @@ app.get("/", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log("PINK SHOP запущен на порту " + PORT);
+  console.log(`PINK SHOP запущен на порту ${PORT}`);
 });

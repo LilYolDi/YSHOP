@@ -1,0 +1,2 @@
+# YSHOP
+.com

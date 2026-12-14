@@ -1,147 +1,43 @@
 
 const products = [
-  {
-    id: "p1",
-    name: "Мягкий худи Cloud",
-    category: "Одежда",
-    price: 1290,
-    badge: "ХИТ",
-    image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p2",
-    name: "Сумка Mini Rose",
-    category: "Аксессуары",
-    price: 890,
-    badge: "NEW",
-    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p3",
-    name: "Увлажняющий уход",
-    category: "Красота",
-    price: 540,
-    badge: "ПОПУЛЯРНО",
-    image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p4",
-    name: "Беспроводные наушники",
-    category: "Электроника",
-    price: 1890,
-    badge: "",
-    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p5",
-    name: "Ароматическая свеча",
-    category: "Для дома",
-    price: 390,
-    badge: "NEW",
-    image: "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p6",
-    name: "Очки Soft Mood",
-    category: "Аксессуары",
-    price: 620,
-    badge: "",
-    image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p7",
-    name: "Базовая футболка",
-    category: "Одежда",
-    price: 490,
-    badge: "",
-    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p8",
-    name: "Настольная лампа",
-    category: "Для дома",
-    price: 1150,
-    badge: "",
-    image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p9",
-    name: "Мини-колонка",
-    category: "Электроника",
-    price: 990,
-    badge: "",
-    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p10",
-    name: "Набор кистей",
-    category: "Красота",
-    price: 450,
-    badge: "",
-    image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p11",
-    name: "Украшение Pearl",
-    category: "Аксессуары",
-    price: 760,
-    badge: "NEW",
-    image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=85"
-  },
-  {
-    id: "p12",
-    name: "Декоративная ваза",
-    category: "Для дома",
-    price: 680,
-    badge: "",
-    image: "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=85"
-  }
+  {id:"p1",name:"Розовая сумка Cloud",category:"Аксессуары",price:1290,badge:"ХИТ",image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85"},
+  {id:"p2",name:"Нежный уход Skin Set",category:"Красота",price:890,badge:"NEW",image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85"},
+  {id:"p3",name:"Минималистичные наушники",category:"Электроника",price:1590,badge:"ТОП",image:"https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=700&q=85"},
+  {id:"p4",name:"Ароматическая свеча",category:"Для дома",price:420,badge:"",image:"https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=85"},
+  {id:"p5",name:"Мягкий розовый свитер",category:"Одежда",price:1450,badge:"NEW",image:"https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=700&q=85"},
+  {id:"p6",name:"Золотистые серьги",category:"Аксессуары",price:590,badge:"",image:"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=85"},
+  {id:"p7",name:"Увлажняющий крем",category:"Красота",price:510,badge:"",image:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85"},
+  {id:"p8",name:"Декоративная ваза",category:"Для дома",price:760,badge:"",image:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=85"},
+  {id:"p9",name:"Беспроводная колонка",category:"Электроника",price:1190,badge:"",image:"https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85"},
+  {id:"p10",name:"Базовая футболка",category:"Одежда",price:690,badge:"",image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85"},
+  {id:"p11",name:"Очки Pink Mood",category:"Аксессуары",price:830,badge:"NEW",image:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=85"},
+  {id:"p12",name:"Настольная лампа",category:"Для дома",price:980,badge:"",image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85"}
 ];
 
-const $ = (selector, root = document) =>
-  root.querySelector(selector);
-
-const $$ = (selector, root = document) =>
-  [...root.querySelectorAll(selector)];
-
+const $ = selector => document.querySelector(selector);
 const money = value =>
-  `${Number(value).toLocaleString("uk-UA")} ₴`;
+  `${new Intl.NumberFormat("uk-UA").format(value)} ₴`;
 
-let cart = JSON.parse(localStorage.getItem("pinkCart") || "[]");
-let favorites = JSON.parse(
-  localStorage.getItem("pinkFavorites") || "[]"
-);
-
-let category = "Все";
-let search = "";
-let sort = "featured";
+let cart = JSON.parse(localStorage.getItem("pinkShopCart") || "[]");
+let favorites = JSON.parse(localStorage.getItem("pinkShopFavorites") || "[]");
+let activeCategory = "Все товары";
 let toastTimer;
 
-function save() {
-  localStorage.setItem("pinkCart", JSON.stringify(cart));
-  localStorage.setItem(
-    "pinkFavorites",
-    JSON.stringify(favorites)
-  );
-
-  updateCounts();
+function saveState() {
+  localStorage.setItem("pinkShopCart", JSON.stringify(cart));
+  localStorage.setItem("pinkShopFavorites", JSON.stringify(favorites));
+  updateCounters();
 }
 
-function updateCounts() {
-  $("#cartCount").textContent = cart.reduce(
-    (n, item) => n + item.quantity,
-    0
-  );
+function updateCounters() {
+  $("#cartCount").textContent =
+    cart.reduce((sum, item) => sum + item.quantity, 0);
 
-  $("#favCount").textContent = favorites.length;
-
-  $("#drawerCount").textContent =
-    `(${cart.reduce((n, item) => n + item.quantity, 0)})`;
+  $("#favoriteCount").textContent = favorites.length;
 }
 
-function showToast(message) {
+function toast(message) {
   const el = $("#toast");
-
   el.textContent = message;
   el.classList.add("show");
 
@@ -152,519 +48,339 @@ function showToast(message) {
   }, 2200);
 }
 
-function renderProducts() {
-  let list = products.filter(product => {
-    const matchesCategory =
-      category === "Все" || product.category === category;
+function filteredProducts() {
+  const query = $("#searchInput").value.trim().toLowerCase();
 
-    const matchesSearch =
-      (product.name + " " + product.category)
-        .toLowerCase()
-        .includes(search.toLowerCase());
-
-    return matchesCategory && matchesSearch;
-  });
-
-  if (sort === "price-low") {
-    list.sort((a, b) => a.price - b.price);
-  }
-
-  if (sort === "price-high") {
-    list.sort((a, b) => b.price - a.price);
-  }
-
-  if (sort === "name") {
-    list.sort((a, b) =>
-      a.name.localeCompare(b.name, "ru")
-    );
-  }
-
-  $("#productTotal").textContent =
-    `${list.length} товаров`;
-
-  $("#emptyState").classList.toggle(
-    "hidden",
-    list.length > 0
+  let list = products.filter(p =>
+    (activeCategory === "Все товары" || p.category === activeCategory) &&
+    `${p.name} ${p.category}`.toLowerCase().includes(query)
   );
 
-  $("#productGrid").innerHTML = list.map(product => `
+  const sort = $("#sortSelect").value;
+
+  if (sort === "cheap") list.sort((a,b) => a.price-b.price);
+  if (sort === "expensive") list.sort((a,b) => b.price-a.price);
+  if (sort === "name") {
+    list.sort((a,b) => a.name.localeCompare(b.name, "ru"));
+  }
+
+  return list;
+}
+
+function renderProducts() {
+  const list = filteredProducts();
+
+  $("#emptyState").classList.toggle("hidden", list.length > 0);
+
+  $("#productGrid").innerHTML = list.map(p => `
     <article class="product-card">
-
       <div class="product-image">
-        <img
-          src="${product.image}"
-          alt="${product.name}"
-          loading="lazy"
-          onerror="this.src='https://placehold.co/600x600/ffe6f0/c65b8b?text=PINK+SHOP'"
-        >
+        <img src="${p.image}" alt="${p.name}" loading="lazy">
 
-        ${
-          product.badge
-            ? `<span class="product-badge">${product.badge}</span>`
-            : ""
-        }
+        ${p.badge ? `<span class="product-badge">${p.badge}</span>` : ""}
 
         <button
-          class="heart-btn ${
-            favorites.includes(product.id) ? "active" : ""
-          }"
-          data-fav="${product.id}"
+          class="favorite-button ${favorites.includes(p.id) ? "selected" : ""}"
+          data-favorite="${p.id}"
           aria-label="В избранное"
         >
-          ${favorites.includes(product.id) ? "♥" : "♡"}
+          ${favorites.includes(p.id) ? "♥" : "♡"}
         </button>
       </div>
 
       <div class="product-info">
-
-        <span class="product-category">
-          ${product.category.toUpperCase()}
-        </span>
-
-        <h3>${product.name}</h3>
+        <span class="product-category">${p.category}</span>
+        <h3>${p.name}</h3>
 
         <div class="product-bottom">
-          <span class="price">
-            ${money(product.price)}
-          </span>
-
-          <button
-            class="add-btn"
-            data-add="${product.id}"
-            aria-label="Добавить в корзину"
-          >+</button>
+          <span class="price">${money(p.price)}</span>
+          <button class="add-button" data-add="${p.id}">
+            + В корзину
+          </button>
         </div>
-
       </div>
     </article>
   `).join("");
 }
 
-function setCategory(value) {
-  category = value;
-
-  $$("#filterChips .chip").forEach(button => {
-    button.classList.toggle(
-      "active",
-      button.dataset.category === value
-    );
-  });
-
-  $$("#categoryGrid .category-card").forEach(button => {
-    button.classList.toggle(
-      "active",
-      button.dataset.category === value
-    );
-  });
-
-  renderProducts();
-}
-
 function addToCart(id) {
-  const item = cart.find(product => product.id === id);
+  const item = cart.find(x => x.id === id);
 
   if (item) {
-    item.quantity++;
+    item.quantity = Math.min(99, item.quantity + 1);
   } else {
-    cart.push({
-      id,
-      quantity: 1
-    });
+    cart.push({id, quantity:1});
   }
 
-  save();
+  saveState();
   renderCart();
-  showToast("Добавлено в корзину ♡");
+  toast("Добавлено в корзину ♡");
 }
 
 function toggleFavorite(id) {
-  if (favorites.includes(id)) {
-    favorites = favorites.filter(item => item !== id);
-  } else {
-    favorites.push(id);
-  }
+  favorites = favorites.includes(id)
+    ? favorites.filter(x => x !== id)
+    : [...favorites, id];
 
-  save();
+  saveState();
   renderProducts();
   renderFavorites();
+}
 
-  showToast(
-    favorites.includes(id)
-      ? "Добавлено в избранное"
-      : "Удалено из избранного"
-  );
+function cartTotal() {
+  return cart.reduce((sum, item) => {
+    const p = products.find(x => x.id === item.id);
+    return sum + (p ? p.price * item.quantity : 0);
+  }, 0);
 }
 
 function renderCart() {
   const host = $("#cartItems");
 
   if (!cart.length) {
-    host.innerHTML = `
-      <div class="drawer-empty">
-        <b>♡</b>
-        Корзина пока пустая.<br>
-        Самое время найти что-нибудь красивое!
-      </div>
-    `;
+    host.innerHTML =
+      '<p class="empty-state">Корзина пока пустая ♡</p>';
   } else {
-    host.innerHTML = cart.map(row => {
-      const product = products.find(
-        item => item.id === row.id
-      );
-
-      if (!product) return "";
+    host.innerHTML = cart.map(item => {
+      const p = products.find(x => x.id === item.id);
+      if (!p) return "";
 
       return `
-        <div class="cart-row">
-
-          <img src="${product.image}" alt="">
+        <div class="drawer-item">
+          <img src="${p.image}" alt="">
 
           <div>
-            <h4>${product.name}</h4>
-            <small>${money(product.price)}</small>
+            <h4>${p.name}</h4>
+            <p>${money(p.price)}</p>
 
-            <div class="qty">
-              <button
-                data-qty="${product.id}"
-                data-delta="-1"
-              >−</button>
-
-              <span>${row.quantity}</span>
-
-              <button
-                data-qty="${product.id}"
-                data-delta="1"
-              >+</button>
+            <div class="quantity-controls">
+              <button data-quantity="${p.id}" data-change="-1">−</button>
+              <span>${item.quantity}</span>
+              <button data-quantity="${p.id}" data-change="1">+</button>
             </div>
           </div>
 
-          <button
-            class="remove-btn"
-            data-remove="${product.id}"
-          >×</button>
-
+          <button class="remove-item" data-remove="${p.id}">×</button>
         </div>
       `;
     }).join("");
   }
 
-  const total = cart.reduce((sum, row) => {
-    const product = products.find(
-      item => item.id === row.id
-    );
-
-    return sum + product.price * row.quantity;
-  }, 0);
-
-  $("#cartTotal").textContent = money(total);
-  $("#checkoutTotal").textContent = money(total);
+  $("#cartTotal").textContent = money(cartTotal());
+  $("#orderTotal").textContent = money(cartTotal());
 }
 
 function renderFavorites() {
   const host = $("#favoriteItems");
 
-  const items = products.filter(
-    product => favorites.includes(product.id)
-  );
+  const list = favorites
+    .map(id => products.find(p => p.id === id))
+    .filter(Boolean);
 
-  if (!items.length) {
-    host.innerHTML = `
-      <div class="drawer-empty">
-        <b>♡</b>
-        Здесь пока ничего нет.
-      </div>
-    `;
+  host.innerHTML = list.length
+    ? list.map(p => `
+      <div class="drawer-item">
+        <img src="${p.image}" alt="">
 
-    return;
-  }
-
-  host.innerHTML = items.map(product => `
-    <div class="cart-row">
-
-      <img src="${product.image}" alt="">
-
-      <div>
-        <h4>${product.name}</h4>
-        <small>${money(product.price)}</small>
-
-        <div class="qty">
-          <button data-add="${product.id}">
-            В корзину +
+        <div>
+          <h4>${p.name}</h4>
+          <p>${money(p.price)}</p>
+          <button class="add-button" data-add="${p.id}">
+            + В корзину
           </button>
         </div>
+
+        <button class="remove-item" data-favorite="${p.id}">×</button>
       </div>
-
-      <button
-        class="remove-btn"
-        data-fav="${product.id}"
-      >×</button>
-
-    </div>
-  `).join("");
+    `).join("")
+    : '<p class="empty-state">Здесь пока ничего нет ♡</p>';
 }
 
 function openDrawer(id) {
-  closeModal();
-
-  $("#overlay").classList.add("show");
-
-  $$(".drawer").forEach(drawer => {
-    drawer.classList.remove("open");
-    drawer.setAttribute("aria-hidden", "true");
-  });
-
-  const drawer = $(id);
-
-  drawer.classList.add("open");
-  drawer.setAttribute("aria-hidden", "false");
+  closePanels();
+  $("#overlay").classList.add("visible");
+  $(id).classList.add("open");
 }
 
-function closeDrawers() {
-  $$(".drawer").forEach(drawer => {
-    drawer.classList.remove("open");
-    drawer.setAttribute("aria-hidden", "true");
-  });
+function closePanels() {
+  document.querySelectorAll(".drawer").forEach(el =>
+    el.classList.remove("open")
+  );
 
-  $("#overlay").classList.remove("show");
+  $("#orderModal").classList.remove("open");
+  $("#overlay").classList.remove("visible");
 }
 
-function openModal() {
-  if (!cart.length) {
-    showToast("Сначала добавь товары в корзину");
-    return;
-  }
-
-  closeDrawers();
-  renderCart();
-
-  $("#checkoutModal").classList.add("show");
-}
-
-function closeModal() {
-  $("#checkoutModal").classList.remove("show");
-}
-
-/* Обработка кнопок */
-
-document.addEventListener("click", event => {
-
+$("#productGrid").addEventListener("click", event => {
   const add = event.target.closest("[data-add]");
+  const fav = event.target.closest("[data-favorite]");
 
-  if (add) {
-    addToCart(add.dataset.add);
-    return;
-  }
+  if (add) addToCart(add.dataset.add);
+  if (fav) toggleFavorite(fav.dataset.favorite);
+});
 
-  const fav = event.target.closest("[data-fav]");
-
-  if (fav) {
-    toggleFavorite(fav.dataset.fav);
-    return;
-  }
-
-  const qty = event.target.closest("[data-qty]");
-
-  if (qty) {
-    const row = cart.find(
-      item => item.id === qty.dataset.qty
-    );
-
-    if (row) {
-      row.quantity += Number(qty.dataset.delta);
-
-      if (row.quantity <= 0) {
-        cart = cart.filter(item => item.id !== row.id);
-      }
-    }
-
-    save();
-    renderCart();
-    return;
-  }
-
+$("#cartItems").addEventListener("click", event => {
+  const qty = event.target.closest("[data-quantity]");
   const remove = event.target.closest("[data-remove]");
 
-  if (remove) {
-    cart = cart.filter(
-      item => item.id !== remove.dataset.remove
-    );
+  if (qty) {
+    const item = cart.find(x => x.id === qty.dataset.quantity);
 
-    save();
+    if (item) {
+      item.quantity = Math.max(
+        0,
+        item.quantity + Number(qty.dataset.change)
+      );
+    }
+
+    cart = cart.filter(x => x.quantity > 0);
+
+    saveState();
     renderCart();
-    return;
   }
 
-  const chip = event.target.closest("[data-category]");
-
-  if (chip) {
-    setCategory(chip.dataset.category);
-    return;
-  }
-
-  if (event.target.closest("[data-close]")) {
-    closeDrawers();
-  }
-
-  if (event.target.closest("[data-modal-close]")) {
-    closeModal();
+  if (remove) {
+    cart = cart.filter(x => x.id !== remove.dataset.remove);
+    saveState();
+    renderCart();
   }
 });
 
-/* Поиск и сортировка */
+$("#favoriteItems").addEventListener("click", event => {
+  const add = event.target.closest("[data-add]");
+  const fav = event.target.closest("[data-favorite]");
 
-$("#searchInput").addEventListener("input", event => {
-  search = event.target.value;
+  if (add) addToCart(add.dataset.add);
+  if (fav) toggleFavorite(fav.dataset.favorite);
+});
+
+$("#categoryList").addEventListener("click", event => {
+  const button = event.target.closest("[data-category]");
+  if (!button) return;
+
+  activeCategory = button.dataset.category;
+
+  document.querySelectorAll(".category-chip").forEach(el => {
+    el.classList.toggle("active", el === button);
+  });
+
   renderProducts();
 });
 
-$("#sortSelect").addEventListener("change", event => {
-  sort = event.target.value;
-  renderProducts();
-});
+$("#searchInput").addEventListener("input", renderProducts);
+$("#sortSelect").addEventListener("change", renderProducts);
 
-$("#resetFilters").addEventListener("click", () => {
-  search = "";
-  $("#searchInput").value = "";
-  setCategory("Все");
-});
-
-/* Открытие корзины */
-
-$("#cartBtn").addEventListener("click", () => {
+$("#cartOpen").addEventListener("click", () => {
   renderCart();
   openDrawer("#cartDrawer");
 });
 
-/* Открытие избранного */
-
-$("#favoritesBtn").addEventListener("click", () => {
+$("#favoritesOpen").addEventListener("click", () => {
   renderFavorites();
   openDrawer("#favoritesDrawer");
 });
 
-$("#overlay").addEventListener("click", closeDrawers);
+$("#overlay").addEventListener("click", closePanels);
 
-/* Оформление заказа */
+document.querySelectorAll("[data-close]").forEach(el => {
+  el.addEventListener("click", closePanels);
+});
 
-$("#checkoutBtn").addEventListener("click", openModal);
+$("#checkoutButton").addEventListener("click", () => {
+  if (!cart.length) {
+    return toast("Сначала добавь товары в корзину");
+  }
 
-$("#checkoutForm").addEventListener(
-  "submit",
-  async event => {
+  closePanels();
 
-    event.preventDefault();
+  $("#formMessage").textContent = "";
+  $("#orderModal").classList.add("open");
+  $("#overlay").classList.add("visible");
+});
 
-    const form = event.currentTarget;
+$("#orderForm").addEventListener("submit", async event => {
+  event.preventDefault();
 
-    const button = form.querySelector(
-      'button[type="submit"]'
-    );
+  if (!cart.length) return;
 
-    const data = Object.fromEntries(
-      new FormData(form).entries()
-    );
+  const form = new FormData(event.currentTarget);
 
-    const items = cart.map(row => {
-      const product = products.find(
-        item => item.id === row.id
-      );
+  const payload = {
+    customer: {
+      name: form.get("name"),
+      phone: form.get("phone"),
+      comment: form.get("comment")
+    },
+
+    items: cart.map(item => {
+      const p = products.find(x => x.id === item.id);
 
       return {
-        id: product.id,
-        name: product.name,
-        price: product.price,
-        quantity: row.quantity
+        id: p.id,
+        name: p.name,
+        price: p.price,
+        quantity: item.quantity
       };
+    })
+  };
+
+  const button = $("#submitOrder");
+
+  button.disabled = true;
+  button.textContent = "Отправляем...";
+  $("#formMessage").textContent = "";
+
+  try {
+    const response = await fetch("/api/orders", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify(payload)
     });
 
-    button.disabled = true;
-    button.textContent = "Отправляем...";
+    const result = await response.json();
 
-    $("#formMessage").textContent = "";
-
-    try {
-
-      const response = await fetch("/api/orders", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          customer: data,
-          items
-        })
-      });
-
-      const result = await response.json();
-
-      if (!response.ok) {
-        throw new Error(
-          result.error || "Не удалось оформить заказ"
-        );
-      }
-
-      $("#formMessage").textContent =
-        `Заказ ${result.orderId} создан. ` +
-        "Это демонстрационный режим: оплата и доставка не подключены.";
-
-      cart = [];
-
-      save();
-      renderCart();
-      form.reset();
-
-      setTimeout(() => {
-        closeModal();
-        showToast("Спасибо за заказ! ♡");
-        $("#formMessage").textContent = "";
-      }, 2600);
-
-    } catch (error) {
-
-      $("#formMessage").textContent = error.message;
-
-    } finally {
-
-      button.disabled = false;
-      button.innerHTML =
-        'Подтвердить заказ <span>♡</span>';
+    if (!response.ok) {
+      throw new Error(result.error || "Не удалось отправить заказ");
     }
+
+    cart = [];
+
+    saveState();
+    renderCart();
+    renderProducts();
+
+    event.currentTarget.reset();
+    closePanels();
+
+    toast(`Заказ ${result.orderId} отправлен ♡`);
+
+  } catch (error) {
+    $("#formMessage").textContent =
+      error.message || "Ошибка соединения с сервером.";
+
+  } finally {
+    button.disabled = false;
+    button.textContent = "Отправить заказ →";
   }
-);
-
-/* Мобильное меню */
-
-$("#menuBtn").addEventListener("click", () => {
-
-  const nav = $(".desktop-nav");
-
-  const isOpen = nav.style.display === "flex";
-
-  nav.style.display = isOpen ? "none" : "flex";
-  nav.style.position = "absolute";
-  nav.style.top = "65px";
-  nav.style.left = "0";
-  nav.style.right = "0";
-  nav.style.padding = "20px";
-  nav.style.background = "white";
-  nav.style.flexDirection = "column";
-  nav.style.gap = "18px";
 });
 
-/* Закрытие окон клавишей Escape */
+$("#menuToggle").addEventListener("click", () => {
+  $("#mainNav").classList.toggle("open");
+});
+
+$("#mainNav").addEventListener("click", event => {
+  if (event.target.closest("a")) {
+    $("#mainNav").classList.remove("open");
+  }
+});
 
 document.addEventListener("keydown", event => {
-  if (event.key === "Escape") {
-    closeDrawers();
-    closeModal();
-  }
+  if (event.key === "Escape") closePanels();
 });
-
-/* Запуск */
 
 $("#year").textContent = new Date().getFullYear();
 
-updateCounts();
+updateCounters();
 renderProducts();
 renderCart();
 renderFavorites();

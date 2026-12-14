@@ -3,7 +3,7 @@
   "name": "pink-shop",
   "version": "1.0.0",
   "private": true,
-  "description": "PINK SHOP — интернет-магазин",
+  "description": "PINK SHOP — розовый интернет-магазин",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

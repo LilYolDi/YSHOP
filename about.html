@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <meta name="description" content="Узнай больше о магазине YSHOP.">
+  <title>О магазине — YSHOP</title>
+
+  <link rel="icon" type="image/jpeg" href="./logo.jpg">
+  <link rel="apple-touch-icon" href="./logo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+
+  <style>
+    .about-page {
+      padding: 75px 7% 90px;
+      max-width: 1250px;
+      margin: auto;
+    }
+
+    .about-hero {
+      text-align: center;
+      padding: 65px 20px;
+      background: linear-gradient(135deg,#fff5f9,#ffe5ef);
+      border-radius: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-hero h1 {
+      font-size: clamp(38px,5vw,60px);
+      margin: 18px 0;
+      letter-spacing: -2px;
+    }
+
+    .about-hero h1 em {
+      color: var(--pink);
+      font-style: normal;
+    }
+
+    .about-hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #806e77;
+      line-height: 1.9;
+      font-size: 14px;
+    }
+
+    .about-content {
+      max-width: 850px;
+      margin: 65px auto;
+      text-align: center;
+    }
+
+    .about-content h2 {
+      font-size: 30px;
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+
+    .about-content h2 em {
+      color: var(--pink);
+      font-style: normal;
+    }
+
+    .about-content p {
+      color: #806e77;
+      line-height: 2;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .about-cards {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+      margin: 55px 0;
+    }
+
+    .about-card {
+      background: #fff;
+      border: 1px solid #f7e8ee;
+      box-shadow: var(--shadow);
+      border-radius: 20px;
+      padding: 32px 22px;
+      text-align: center;
+      transition: .25s;
+    }
+
+    .about-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .about-card span {
+      display: block;
+      font-size: 30px;
+      color: var(--pink);
+      margin-bottom: 16px;
+    }
+
+    .about-card h3 {
+      font-size: 16px;
+      margin: 0 0 12px;
+    }
+
+    .about-card p {
+      color: #806e77;
+      font-size: 12px;
+      line-height: 1.9;
+      margin: 0;
+    }
+
+    .about-bottom {
+      text-align: center;
+      background: #fff5f9;
+      border-radius: 25px;
+      padding: 45px 20px;
+    }
+
+    .about-bottom h2 {
+      font-size: 27px;
+      margin: 0 0 15px;
+    }
+
+    .about-bottom p {
+      color: #806e77;
+      margin-bottom: 25px;
+      line-height: 1.8;
+    }
+
+    @media(max-width:700px) {
+      .about-page {
+        padding: 35px 5% 60px;
+      }
+
+      .about-hero {
+        padding: 48px 18px;
+      }
+
+      .about-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .about-content {
+        margin: 45px auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="announcement">
+    ♡ Добро пожаловать в YSHOP — покупки с любовью ♡
+  </div>
+
+  <header class="header">
+    <a class="logo" href="./index.html">Y<span>SHOP</span><i>♡</i></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="./index.html#catalog">Каталог</a>
+      <a href="./about.html">О магазине</a>
+      <a href="./index.html#footer">Контакты</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-button" href="./index.html#catalog">♡</a>
+      <a class="icon-button cart-button" href="./index.html#catalog">Магазин →</a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <main class="about-page">
+
+    <section class="about-hero">
+      <span class="eyebrow">WELCOME TO YSHOP</span>
+
+      <h1>Больше, чем просто <em>магазин.</em></h1>
+
+      <p>
+        YSHOP — место, где стиль, удобство и приятные покупки
+        встречаются в одном пространстве.
+        Мы хотим, чтобы выбирать любимые вещи было легко,
+        приятно и интересно.
+      </p>
+    </section>
+
+    <section class="about-content">
+      <span class="eyebrow">OUR STORY ♡</span>
+
+      <h2>Добро пожаловать в <em>YSHOP</em></h2>
+
+      <p>
+        Мы создали YSHOP для тех, кто любит находить интересные,
+        красивые и полезные вещи. Наша идея проста:
+        сделать покупки удобными и приятными.
+      </p>
+
+      <p>
+        Здесь ты можешь познакомиться с разными категориями
+        товаров, выбрать то, что тебе нравится, и оформить
+        заказ в несколько простых шагов.
+      </p>
+
+      <p>
+        Для нас важно, чтобы каждый посетитель чувствовал себя
+        комфортно и мог легко найти что-то для себя.
+      </p>
+    </section>
+
+    <section class="about-cards">
+
+      <div class="about-card">
+        <span>♡</span>
+        <h3>Выбор с любовью</h3>
+        <p>
+          Мы стремимся собирать интересные товары,
+          которые способны порадовать.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <span>✦</span>
+        <h3>Удобство</h3>
+        <p>
+          Простой каталог, понятная навигация
+          и комфортное оформление заказа.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <span>✓</span>
+        <h3>Забота о покупателях</h3>
+        <p>
+          Мы ценим внимание каждого посетителя
+          и стремимся сделать покупки приятными.
+        </p>
+      </div>
+
+    </section>
+
+    <section class="about-bottom">
+      <span class="eyebrow">FIND YOUR FAVORITES</span>
+
+      <h2>Твоя история покупок начинается здесь ♡</h2>
+
+      <p>
+        Загляни в каталог и найди то, что поднимает настроение.
+      </p>
+
+      <a class="primary-button" href="./index.html#catalog">
+        Перейти в каталог <span>→</span>
+      </a>
+    </section>
+
+  </main>
+
+  <footer id="footer">
+    <a class="logo footer-logo" href="./index.html">
+      Y<span>SHOP</span><i>♡</i>
+    </a>
+
+    <p>Покупки, которые поднимают настроение.</p>
+
+    <small>
+      © <span id="year"></span> YSHOP. Все права защищены.
+    </small>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    menuToggle.addEventListener("click", () => {
+      mainNav.classList.toggle("open");
+    });
+  </script>
+
+</body>
+</html>
